@@ -4,9 +4,9 @@ const appsInfo = {
     "pikapile": {
         id: "pikapile",
         logo: "/app/pikapile/icon.png",
-        title: "Pika记账 · PikaPile",
-        subtitle: "攒两天，一起记",
-        summary: "一次添加最多 10 张付款截图或小票照片。AI 帮你整理草稿，Pika 对照已有流水提醒可能重复的支出。忙的时候先收好，有空再逐笔确认。\n账本保存在本机，Pika 没有自营服务器。可选 iCloud 同步。只有授权云端识别后，凭证才会直接发给你选择的 AI 服务商。",
+        title: "Pika记账 - AI 截图记账",
+        subtitle: "随心、省心、放心",
+        summary: "顺手截图，有空再记。授权后，云端 AI 帮你整理草稿。同一笔消费出现在购物订单和信用卡账单里？Pika 会提醒你核对，确认后再入账。\n无需注册，账本默认保存在本机，可选 iCloud 同步。Pika 没有自营服务器，云端识别请求直接发给你选择的服务商。\n手动记账和单张提交免费。一次购买永久解锁 Pro，可用全部配色，在 App 或系统相册一次提交最多 10 张图片。云端 AI 需自行配置，服务商可能另行收费。",
         platform: ["iPhone · iOS 18.6+"],
         availability: "准备上架",
         primaryUrl: "mailto:dev@ximatai.net?subject=PikaPile",
