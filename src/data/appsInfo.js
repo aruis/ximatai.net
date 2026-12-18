@@ -5,8 +5,8 @@ const appsInfo = {
         id: "pikapile",
         logo: "/app/pikapile/icon.png",
         title: "Pika记账 · PikaPile",
-        subtitle: "先收下凭证，有空再记账",
-        summary: "从相册分享付款截图，或添加纸质小票照片。设置识别后，逐笔核对金额和分类，确认后才计入收支。\n长按加号，离线也能记一笔。点开分类查看流水，在年度回顾里对比每月开销。",
+        subtitle: "攒两天，一起记",
+        summary: "一次添加最多 10 张付款截图或小票照片。AI 帮你整理草稿，Pika 对照已有流水提醒可能重复的支出。忙的时候先收好，有空再逐笔确认。\n账本保存在本机，Pika 没有自营服务器。可选 iCloud 同步。只有授权云端识别后，凭证才会直接发给你选择的 AI 服务商。",
         platform: ["iPhone · iOS 18.6+"],
         availability: "准备上架",
         primaryUrl: "mailto:dev@ximatai.net?subject=PikaPile",
@@ -14,10 +14,10 @@ const appsInfo = {
         secondaryUrl: "#privacy-policy",
         secondaryLabel: "隐私政策 / Privacy",
         screenshots: [
-            { src: "/app/pikapile/categories.png", caption: "本月收支与分类流水", width: 1206, height: 2622 },
+            { src: "/app/pikapile/inbox.png", caption: "两天的凭证，一起核对", width: 1206, height: 2622 },
             { src: "/app/pikapile/confirm.png", caption: "核对草稿，确认入账", width: 1206, height: 2622 },
-            { src: "/app/pikapile/manual.png", caption: "手动记账，离线可用", width: 1206, height: 2622 },
-            { src: "/app/pikapile/annual.png", caption: "年度回顾与月度趋势", width: 1206, height: 2622 }
+            { src: "/app/pikapile/match.png", caption: "发现疑似重复，对照已有流水", width: 1206, height: 2622 },
+            { src: "/app/pikapile/manual.png", caption: "账本保存在本机，离线也能记", width: 1206, height: 2622 }
         ]
     },
     "booktime": {

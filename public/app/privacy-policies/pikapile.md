@@ -2,7 +2,7 @@
 
 更新于 2026 年 12 月 18 日 · English below
 
-Pika记账无需注册。手动记账可以离线使用。我们没有运营用于接收你账本或凭证的服务器，也不在 App 中使用广告或跨应用跟踪。
+Pika记账无需注册。手动记账可以离线使用。Pika 没有自营服务器。账本默认保存在本机，iCloud 同步和第三方 AI 云端识别均可选。我们不在 App 中使用广告或跨应用跟踪。
 
 ### 账本和凭证
 
@@ -36,7 +36,7 @@ App 会检查当前 Apple 账户是否有可恢复的 iCloud 账本。启用同�
 
 Updated December 18, 2026
 
-No PikaPile account is required. Manual entry works offline. We do not run a server that receives your ledger or receipts. The app has no advertising or cross-app tracking.
+No PikaPile account is required. Manual entry works offline. PikaPile runs no servers of its own. Your ledger stays on your device by default. Both iCloud sync and third-party AI recognition are optional. The app has no advertising or cross-app tracking.
 
 ### Your ledger and receipts
 
