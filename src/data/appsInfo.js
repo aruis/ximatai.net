@@ -146,6 +146,27 @@ const appsInfo = {
         privacy:
             "Baton 支持与隐私政策...",
         qa: [],
+    },
+    "mixglide": {
+        id: "mixglide",
+        logo: "/app/mixglide.png",
+        title: "MixGlide",
+        subtitle: "在 Mac 菜单栏里单独调节每个应用的音量",
+        summary:
+            "把浏览器的声音调小，音乐照常播放。也可以让会议声音走耳机，音乐从音箱播放。\n" +
+            "把常用的音量和静音设置存成场景，开会、听歌时一键切换。",
+        platform: ["macOS 26+", "Apple Silicon"],
+        availability: "免费开源 · 正式版",
+        githubUrl: "https://github.com/ximatai/MixGlide",
+        primaryUrl: "https://github.com/ximatai/MixGlide/releases/latest",
+        primaryLabel: "从 GitHub 下载最新版",
+        secondaryUrl: "#privacy-policy",
+        secondaryLabel: "使用与隐私说明",
+        screenshots: [
+            { src: "/app/mixglide-capsule.png", caption: "胶囊布局 · 深色外观", width: 1180, height: 680 },
+            { src: "/app/mixglide-classic.png", caption: "经典布局 · 浅色外观", width: 1180, height: 680 }
+        ],
+        screenshotNote: "两种布局均支持深浅外观。图中的应用和音量为演示数据。"
     }
 
 };

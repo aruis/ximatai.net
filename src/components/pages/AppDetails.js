@@ -16,15 +16,28 @@ const AppDetails = () => {
     const primaryLabel = appDetails?.primaryLabel || (hasStoreUrl ? 'App Store' : '查看详情');
 
     useEffect(() => {
-        // 假设你的Markdown文件放在public文件夹下，并以app的id命名
+        let active = true;
+        setPrivacyPolicy('');
+        window.scrollTo(0, 0);
         fetch(`/app/privacy-policies/${appId}.md`)
-            .then(response => response.text())
+            .then(response => {
+                if (!response.ok) throw new Error('Privacy policy unavailable');
+                return response.text();
+            })
             .then(text => {
-                const html = marked.parse(text);
-                setPrivacyPolicy(DOMPurify.sanitize(html));
+                if (active) setPrivacyPolicy(DOMPurify.sanitize(marked.parse(text)));
+            })
+            .catch(() => {
+                if (active) setPrivacyPolicy('说明暂时无法加载，请刷新重试。');
             });
+        return () => { active = false; };
     }, [appId]);
 
+    useEffect(() => {
+        if (privacyPolicy && window.location.hash === '#privacy-policy') {
+            document.getElementById('privacy-policy')?.scrollIntoView();
+        }
+    }, [privacyPolicy]);
 
     return (
         <div className="bg-slate-900 text-white pb-8 pr-8 pl-8"> {/* Padding调整以提供更多空间 */}
@@ -70,7 +83,7 @@ const AppDetails = () => {
                     {/* App详细信息区 */}
                     <div className="flex flex-col items-center justify-center mt-12 mb-12">
                         <h2 className="text-4xl font-bold mb-4">{appDetails.title}</h2>
-                        <h3 className="text-2xl text-gray-300 mb-4">{appDetails.subtitle}</h3>
+                        <h3 className="text-center text-2xl text-gray-300 mb-4">{appDetails.subtitle}</h3>
                         <p className="text-center text-gray-400 text-base whitespace-pre-line max-w-5xl mb-6">{appDetails.summary}</p>
                         <div className="flex flex-wrap justify-center gap-4 mb-20">
                             {hasStoreUrl && (
@@ -111,10 +124,10 @@ const AppDetails = () => {
                         {appDetails.screenshots && (
                             <section aria-label={`${appDetails.title} 界面预览`} className="w-full max-w-4xl mb-16">
                                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
-                                    {appDetails.screenshots.map(({src, caption}) => (
+                                    {appDetails.screenshots.map(({src, caption, width = 780, height = 1320}) => (
                                         <figure key={src} className="w-full max-w-sm mx-auto">
                                             <img src={src} alt={`${appDetails.title} ${caption}`} loading="lazy"
-                                                 width="780" height="1320"
+                                                 width={width} height={height}
                                                  className="w-full rounded-3xl border border-slate-700 shadow-2xl" />
                                             <figcaption className="mt-4 text-center text-sm text-slate-300">{caption}</figcaption>
                                         </figure>

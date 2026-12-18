@@ -2,16 +2,16 @@ import React from 'react';
 import {NavLink} from 'react-router-dom';
 import {FiExternalLink} from "react-icons/fi";
 
-const navLinkBaseClass = 'py-5 px-3 hover:bg-gray-700 rounded transition duration-300 nav-link';
+const navLinkBaseClass = 'py-3 px-2 sm:py-5 sm:px-3 hover:bg-gray-700 rounded transition duration-300 nav-link';
 
 
 const Navbar = () => {
     return (
         <nav className="bg-slate-900 text-gray-100">
             <div className="max-w-6xl mx-auto px-4">
-                <div className="flex justify-between items-center">
+                <div className="flex flex-col sm:flex-row justify-between items-center">
                     {/* Logo and Title */}
-                    <NavLink to="/" className="flex items-center py-5 px-2">
+                    <NavLink to="/" className="flex items-center pt-4 sm:py-5 px-2">
                         {/* Update the src attribute to your logo's correct path */}
                         <img src="/logo.jpg" alt="Logo"
                              className="h-10 w-10 rounded-full mr-2 border-2 border-white bg-zinc-300"/>
