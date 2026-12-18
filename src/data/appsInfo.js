@@ -1,6 +1,25 @@
 // src/data/appsInfo.js
 
 const appsInfo = {
+    "pikapile": {
+        id: "pikapile",
+        logo: "/app/pikapile/icon.png",
+        title: "Pika记账 · PikaPile",
+        subtitle: "先收下凭证，有空再记账",
+        summary: "从相册分享付款截图，或添加纸质小票照片。设置识别后，逐笔核对金额和分类，确认后才计入收支。\n长按加号，离线也能记一笔。点开分类查看流水，在年度回顾里对比每月开销。",
+        platform: ["iPhone · iOS 18.6+"],
+        availability: "准备上架",
+        primaryUrl: "mailto:dev@ximatai.net?subject=PikaPile",
+        primaryLabel: "联系支持",
+        secondaryUrl: "#privacy-policy",
+        secondaryLabel: "隐私政策 / Privacy",
+        screenshots: [
+            { src: "/app/pikapile/categories.png", caption: "本月收支与分类流水", width: 1206, height: 2622 },
+            { src: "/app/pikapile/confirm.png", caption: "核对草稿，确认入账", width: 1206, height: 2622 },
+            { src: "/app/pikapile/manual.png", caption: "手动记账，离线可用", width: 1206, height: 2622 },
+            { src: "/app/pikapile/annual.png", caption: "年度回顾与月度趋势", width: 1206, height: 2622 }
+        ]
+    },
     "booktime": {
         id: "booktime",
         logo:
