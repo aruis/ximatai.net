@@ -1,12 +1,12 @@
 ## Pika记账隐私政策 / PikaPile Privacy Policy
 
-更新于 2026 年 12 月 18 日 · English below
+更新于 2026 年 12 月 20 日 · English below
 
 Pika记账无需注册。手动记账可以离线使用。Pika 没有自营服务器。账本默认保存在本机，iCloud 同步和第三方 AI 云端识别均可选。我们不在 App 中使用广告或跨应用跟踪。
 
 ### 账本和凭证
 
-你输入的金额、日期、分类、标签、备注、交易记录，以及提交的截图、照片、文字和识别结果，用于整理流水、核对凭证、统计收支和帮助识别重复交易。账本保存在设备上。通过系统相册分享时，预览和选择在本机完成。提交的凭证暂存在本机共享空间，打开 App 后导入。开启快速添加可跳过预览，导入后的识别仍遵循你的设置。
+你输入的金额、日期、分类、标签、备注、交易记录，以及提交的截图、照片、文字和识别结果，用于整理流水、核对凭证、统计收支和帮助识别重复交易。账本保存在设备上。通过系统相册分享时，先在本机预览并选择图片，确认后再提交。提交的凭证暂存在本机共享空间，打开 App 后导入。导入后的识别遵循你的设置。
 
 未处理的凭证不会自动过期。对于已完成的凭证，你可以选择立即移除原件，或保留 7 天或 30 天。更改保留时间不会改写已保存原件的到期日。忽略整张凭证会立即移除原件。你可以在「设置 → 原件保留时间」清理已完成的原件，交易和待处理凭证仍会保留。相册中的原图不受影响。
 
@@ -22,7 +22,7 @@ Pika记账无需注册。手动记账可以离线使用。Pika 没有自营服�
 
 ### Pro 购买
 
-基础记账可免费使用。Pro 为一次性购买，解锁批量提交和全部配色，不包含云端 AI 服务费用。购买、恢复和退款由 Apple 处理。App 和分享扩展通过 Apple 的 StoreKit 核验购买及退款状态，用于判断 Pro 权益。核验时无需提交账本或凭证。你可以在「设置 → Pika Pro」恢复购买。
+基础记账可免费使用。Pro 为一次性购买，解锁批量提交、全部配色和更多小组件外观，不包含云端 AI 服务费用。购买、恢复和退款由 Apple 处理。App、分享扩展和桌面小组件通过 Apple 的 StoreKit 核验购买及退款状态，用于判断 Pro 权益。核验时无需提交账本或凭证。你可以在「设置 → Pika Pro」恢复购买。
 
 ### iCloud、备份和密钥
 
@@ -42,13 +42,13 @@ App 会检查当前 Apple 账户是否有可恢复的 iCloud 账本。启用同�
 
 ## PikaPile Privacy Policy
 
-Updated December 18, 2026
+Updated December 20, 2026
 
 No PikaPile account is required. Manual entry works offline. PikaPile runs no servers of its own. Your ledger stays on your device by default. Both iCloud sync and third-party AI recognition are optional. The app has no advertising or cross-app tracking.
 
 ### Your ledger and receipts
 
-The app stores your ledger locally. It uses amounts, dates, categories, tags, notes, receipt images, text and recognition results to organize transactions, review receipts, calculate totals and identify possible duplicates. The Photos share extension previews images on your device and stores submitted receipts locally until import. Quick Add can skip the preview. Your recognition settings apply when you open the app.
+The app stores your ledger locally. It uses amounts, dates, categories, tags, notes, receipt images, text and recognition results to organize transactions, review receipts, calculate totals and identify possible duplicates. The Photos share extension previews images on your device and stores submitted receipts locally until import. Your recognition settings apply when you open the app.
 
 Pending receipts do not expire automatically. Choose immediate removal or 7 or 30 days of retention for completed originals. Changing this setting does not change existing expiry dates. Dismissing a whole receipt removes its original immediately. Clearing saved originals in Settings → Keep originals leaves transactions, pending receipts and your Photos library intact.
 
@@ -66,7 +66,7 @@ Automatic cloud recognition sends new receipts while enabled. Turn it off or rem
 
 ### Pro purchases
 
-Basic bookkeeping is free. Pro is a one-time purchase for batch submissions and all themes. Cloud AI fees are separate. Apple handles purchases, restores and refunds. The app and its share extension use Apple’s StoreKit to verify Pro access, including refund status. Verification does not require your ledger or receipts. Restore purchases in Settings → Pika Pro.
+Basic bookkeeping is free. Pro is a one-time purchase for batch submissions, all themes and additional widget styles. Cloud AI fees are separate. Apple handles purchases, restores and refunds. The app, share extension and Home Screen widgets use Apple’s StoreKit to verify Pro access, including refund status. Verification does not require your ledger or receipts. Restore purchases in Settings → Pika Pro.
 
 ### iCloud and credentials
 
